@@ -1,20 +1,20 @@
 ---
 # Display name
-title: Alex Johnson
+title: Yizhi Li
 
 # Name pronunciation (optional)
 name_pronunciation: ''
 
 # Full name (for SEO)
-first_name: Alex
-last_name: Johnson
+first_name: Yizhi
+last_name: Li
 
 # Pronouns (optional)
-pronouns: he/him
+pronouns: She/her
 
 # Status emoji
 status:
-  icon: 🚀
+  icon: 
 
 # Is this the primary user of the site?
 superuser: true
